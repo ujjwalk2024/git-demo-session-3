@@ -7,3 +7,6 @@ def add(a,b):
 def multiply(a,b):
     print(a*b)
     return a*b
+
+def div(a,b):
+    return(a/b)
